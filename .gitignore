@@ -1,0 +1,25 @@
+.DS_Store
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+Models/
+models/
+*.safetensors
+*.gguf
+.env
+.env.*
+!.env.example
+
+# Private planning and agent context. These files are intentionally absent from
+# the public repository; the curated technical documentation is the exception.
+CLAUDE.md
+prompt-*.md
+.codex/
+.agents/
+docs/*
+!docs/TECHNICAL_OVERVIEW.md
+!docs/images/
+!docs/images/**

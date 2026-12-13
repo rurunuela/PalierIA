@@ -1,0 +1,1360 @@
+{
+  "sourceLanguage" : "fr",
+  "strings" : {
+    "%@ — %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@"
+          }
+        }
+      }
+    },
+    "%@ : %lld tokens" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ : %2$lld tokens"
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@ de paramètres · %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@ de paramètres · %3$@"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ reçus sur environ %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ reçus sur environ %2$@"
+          }
+        }
+      }
+    },
+    "%@ token/mot" : {
+
+    },
+    "%@ tokens de contexte" : {
+
+    },
+    "%lld %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld %2$@"
+          }
+        }
+      }
+    },
+    "%lld ajoutés par le template" : {
+
+    },
+    "%lld bits" : {
+
+    },
+    "%lld Go de mémoire" : {
+
+    },
+    "%lld langues prises en charge" : {
+
+    },
+    "%lld mots" : {
+
+    },
+    "%lld mots · %lld caractères" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld mots · %2$lld caractères"
+          }
+        }
+      }
+    },
+    "%lld tirage(s) par côté" : {
+
+    },
+    "%lld tirages" : {
+
+    },
+    "%lld tokens" : {
+
+    },
+    "%lld tokens d’entrée" : {
+
+    },
+    "%lld tokens de prompt" : {
+
+    },
+    "%lld tokens générés" : {
+
+    },
+    "%lld tokens maximum" : {
+
+    },
+    "%lld tokens réellement traités" : {
+
+    },
+    "%lld tokens restent dans la fenêtre de contexte de %lld." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld tokens restent dans la fenêtre de contexte de %2$lld."
+          }
+        }
+      }
+    },
+    "%lld tokens restent disponibles." : {
+
+    },
+    "%lld tokens utilisateur" : {
+
+    },
+    "%lld/4 moteurs sélectionnés · minimum 2" : {
+
+    },
+    "+ %@" : {
+
+    },
+    "0 privilégie les choix les plus probables et rend les réponses plus stables. Une valeur élevée augmente la diversité, mais aussi le risque d’imprécision." : {
+
+    },
+    "1. Document source" : {
+
+    },
+    "1. Renseignez chaque bloc utile : rôle, contexte, tâche, contraintes, format et exemples." : {
+
+    },
+    "2. Désactivez ou réordonnez les blocs selon votre besoin." : {
+
+    },
+    "2. Question et ancrage" : {
+
+    },
+    "3. Fenêtre de contexte" : {
+
+    },
+    "3. Le « Prompt réellement assemblé » est exactement le texte produit par cet écran." : {
+
+    },
+    "4 bits contre 8 bits" : {
+
+    },
+    "4. Le tokenizer choisi compte les tokens ; aucun modèle n’est exécuté ici." : {
+
+    },
+    "4. Réponse" : {
+
+    },
+    "A — réglage initial" : {
+
+    },
+    "A : %@" : {
+
+    },
+    "Absent" : {
+
+    },
+    "Active une graine fixe et règle la température à 0" : {
+
+    },
+    "Activer le mode projection" : {
+
+    },
+    "Actualiser le diagnostic" : {
+
+    },
+    "Agrandir l’interface pour une projection" : {
+
+    },
+    "Aide : %@" : {
+
+    },
+    "Aide sur %@" : {
+
+    },
+    "Ajoute les outils de régie, l’Escalier, le Miroir et le mode projection. Les écrans de découverte restent disponibles." : {
+
+    },
+    "Ajouter ce bloc" : {
+
+    },
+    "Ajoutez un seul ingrédient à chaque palier et observez ce qu’il change dans la réponse." : {
+
+    },
+    "Ajustement aux frontières : %@ token(s)" : {
+
+    },
+    "Analyse une image avec Ministral 3 3B. Local — rien ne quitte le Mac." : {
+
+    },
+    "Analyser" : {
+
+    },
+    "Analyser la tokenisation" : {
+
+    },
+    "Analyser localement" : {
+
+    },
+    "Analyser un prompt" : {
+
+    },
+    "Annulé" : {
+
+    },
+    "Annuler" : {
+
+    },
+    "Annuler le test" : {
+
+    },
+    "Apple Intelligence et les moteurs cloud ne donnent pas accès à leurs logits : ce laboratoire est disponible uniquement avec MLX local." : {
+
+    },
+    "Application" : {
+
+    },
+    "Appliquer « S’appuyer sur un document »" : {
+
+    },
+    "Appliquer le modèle de conversation" : {
+
+    },
+    "Appliquer le modèle de conversation (chat template)" : {
+
+    },
+    "Appliquer une technique" : {
+
+    },
+    "Au-delà de 75 % : risque important de pression mémoire et de ralentissement." : {
+
+    },
+    "Aucun contenu n’est envoyé automatiquement vers Le Chat ou un autre service." : {
+
+    },
+    "Aucun modèle MLX installé" : {
+
+    },
+    "Aucun modèle vision installé" : {
+
+    },
+    "Aucun résultat" : {
+
+    },
+    "Aucune analyse" : {
+
+    },
+    "Aucune mesure enregistrée." : {
+
+    },
+    "Augmenter la limite allonge le temps de calcul et peut accroître la mémoire utilisée." : {
+
+    },
+    "AVANT LA DÉMONSTRATION" : {
+
+    },
+    "B — autre réglage" : {
+
+    },
+    "B : %@" : {
+
+    },
+    "Banc d’essai des modèles installés" : {
+
+    },
+    "Budget de sortie" : {
+
+    },
+    "Budget mensuel facultatif (€)" : {
+
+    },
+    "Calculer le budget" : {
+
+    },
+    "Ce moteur fournit le compte exact, mais pas son découpage interne." : {
+
+    },
+    "Ces valeurs sont locales et indicatives : elles ne représentent pas le quota officiel du compte Mistral." : {
+
+    },
+    "Cette suppression est définitive. Aucun modèle ni réglage ne sera supprimé." : {
+
+    },
+    "Cette valeur est le nombre maximal de tokens que le moteur peut générer. Ce n’est pas une longueur garantie." : {
+
+    },
+    "Changer d’image" : {
+
+    },
+    "Chargement…" : {
+
+    },
+    "Charger les modèles" : {
+
+    },
+    "Choisir un TXT ou un PDF" : {
+
+    },
+    "Choisir une image" : {
+
+    },
+    "Choisissez deux formulations distinctes. Vous pourrez encore les modifier dans le comparateur avant de lancer les tirages." : {
+
+    },
+    "Choisissez un exemple ou saisissez un texte, puis lancez l’analyse." : {
+
+    },
+    "Clé API Mistral" : {
+
+    },
+    "Cloud — envoyé à Mistral" : {
+
+    },
+    "Comment utiliser le Composer ?" : {
+
+    },
+    "Comparable uniquement avec une mesure du même protocole, du même modèle et de la même révision." : {
+
+    },
+    "Comparaison A/B" : {
+
+    },
+    "Comparateur" : {
+
+    },
+    "Comparer" : {
+
+    },
+    "COMPARER" : {
+
+    },
+    "Comparer A/B" : {
+
+    },
+    "Comparer deux moteurs demande de conserver exactement la même valeur." : {
+
+    },
+    "Comparer deux textes" : {
+
+    },
+    "Comparer séquentiellement" : {
+
+    },
+    "Comparez le nombre de tokens selon le moteur. Le découpage détaillé apparaît seulement lorsque le tokenizer le rend disponible." : {
+
+    },
+    "Comparez une réponse libre à une réponse explicitement limitée au texte fourni." : {
+
+    },
+    "Complétion brute : le texte est transmis sans gabarit de conversation." : {
+
+    },
+    "Composer" : {
+
+    },
+    "Composer un prompt par blocs" : {
+
+    },
+    "COMPRENDRE" : {
+
+    },
+    "Comprendre l’entrée du modèle" : {
+
+    },
+    "Comprendre l’IA, pas à pas" : {
+
+    },
+    "Comprendre la limite de sortie" : {
+
+    },
+    "Comprendre la température" : {
+
+    },
+    "Comprendre les réglages de génération" : {
+
+    },
+    "Comptage des tokens…" : {
+
+    },
+    "Comptage exact" : {
+
+    },
+    "Comptage…" : {
+
+    },
+    "config.json lu dans le cache local : les valeurs correspondent à la révision attendue." : {
+
+    },
+    "Conseil : %@" : {
+
+    },
+    "Consommation locale estimée ce mois-ci : %lld tokens d’entrée · %lld tokens de sortie" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Consommation locale estimée ce mois-ci : %1$lld tokens d’entrée · %2$lld tokens de sortie"
+          }
+        }
+      }
+    },
+    "CONSTRUIRE" : {
+
+    },
+    "Construisez le texte qui sera envoyé au modèle en combinant des ingrédients explicites." : {
+
+    },
+    "Contexte" : {
+
+    },
+    "Copier l’entrée complète" : {
+
+    },
+    "Copier le message" : {
+
+    },
+    "Copier les instructions" : {
+
+    },
+    "Côté A" : {
+
+    },
+    "Côté B" : {
+
+    },
+    "Courriel %lld" : {
+
+    },
+    "Courriel D10" : {
+
+    },
+    "Coût estimé : %@ %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Coût estimé : %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Coût estimé indisponible : renseignez les tarifs dans Réglages." : {
+
+    },
+    "Débit" : {
+
+    },
+    "Déconseillé" : {
+
+    },
+    "Découpage public" : {
+
+    },
+    "Dépassement de %lld tokens : le moteur devra refuser, tronquer ou réduire l’historique." : {
+
+    },
+    "Dépassement de %lld tokens. Réduisez le document, la question ou la réserve ; rien ne sera tronqué automatiquement." : {
+
+    },
+    "Dernier test MLX" : {
+
+    },
+    "Descendre" : {
+
+    },
+    "Détails de l’exécution" : {
+
+    },
+    "Détails techniques" : {
+
+    },
+    "Détection uniquement · aucune requête envoyée" : {
+
+    },
+    "Deux formulations, un même moteur et des réglages identiques. Les tirages sont exécutés en séquence." : {
+
+    },
+    "Devrait tenir" : {
+
+    },
+    "Diagnostic" : {
+
+    },
+    "Document" : {
+
+    },
+    "Écart : %@" : {
+
+    },
+    "Échec" : {
+
+    },
+    "Économie d’énergie activée" : {
+
+    },
+    "Économie d’énergie désactivée" : {
+
+    },
+    "Effacer tout l’historique local ?" : {
+
+    },
+    "En attente…" : {
+
+    },
+    "En cours" : {
+
+    },
+    "En savoir plus sur %@" : {
+
+    },
+    "Enregistrer" : {
+
+    },
+    "Enregistrer les estimations" : {
+
+    },
+    "Entre 55 % et 75 % : fermez les applications gourmandes." : {
+
+    },
+    "Entrée par million de tokens (€)" : {
+
+    },
+    "Entrée préparée" : {
+
+    },
+    "Entrée réellement préparée" : {
+
+    },
+    "Envoyer à Mistral" : {
+
+    },
+    "Envoyer ce document vers le cloud ?" : {
+
+    },
+    "Envoyer ce prompt à un fournisseur cloud ?" : {
+
+    },
+    "Envoyer et comparer" : {
+
+    },
+    "Envoyer le document" : {
+
+    },
+    "Erreur" : {
+
+    },
+    "Escalier" : {
+
+    },
+    "Espace annoncé pour les deux modèles : %@. Les exécutions sont séquentielles et chaque modèle est déchargé avant le suivant." : {
+
+    },
+    "Estimation du catalogue" : {
+
+    },
+    "Estimation inférieure ou égale à 55 % de la mémoire physique." : {
+
+    },
+    "Estimation locale Mistral" : {
+
+    },
+    "estimée" : {
+
+    },
+    "Étape %lld sur %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Étape %1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "État thermique : %@ → %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "État thermique : %1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "exacte" : {
+
+    },
+    "exacts" : {
+
+    },
+    "Exécution de %@…" : {
+
+    },
+    "Exécution en cours…" : {
+
+    },
+    "Exécution séquentielle : %@" : {
+
+    },
+    "Exemple anglais" : {
+
+    },
+    "Exemple français" : {
+
+    },
+    "Expérience" : {
+
+    },
+    "Exporter en instructions d’agent" : {
+
+    },
+    "Exporter le fichier .md" : {
+
+    },
+    "Fiches hors ligne D9 à D14 : entrées exactes, réglages, déroulé, observations et repli." : {
+
+    },
+    "FORMATEUR" : {
+
+    },
+    "Français non pris en charge" : {
+
+    },
+    "Français pris en charge" : {
+
+    },
+    "Génération…" : {
+
+    },
+    "Graine" : {
+
+    },
+    "Graine : %lld" : {
+
+    },
+    "Graine %lld" : {
+
+    },
+    "Graine fixe" : {
+
+    },
+    "Historique local" : {
+
+    },
+    "Hubo Soft" : {
+
+    },
+    "ID %lld" : {
+
+    },
+    "Identifiant et révision vérifiés" : {
+
+    },
+    "Image et consigne" : {
+
+    },
+    "Inspecter cette exécution" : {
+
+    },
+    "Inspecter l’entrée du modèle" : {
+
+    },
+    "Installé" : {
+
+    },
+    "Interface" : {
+
+    },
+    "Interroger le document" : {
+
+    },
+    "Interroger un document" : {
+
+    },
+    "Inversez une formulation orientée pour montrer qu’un modèle peut produire deux réponses convaincantes et opposées." : {
+
+    },
+    "Jouer les six paliers" : {
+
+    },
+    "Juste" : {
+
+    },
+    "L’entrée complète est le nombre réellement traité par MLX. Foundation Models fournit le compte du texte demandé, mais ne publie pas sa représentation interne complète." : {
+
+    },
+    "L’escalier du prompt" : {
+
+    },
+    "L’import et l’extraction restent locaux. Un envoi cloud demande une confirmation séparée." : {
+
+    },
+    "La clé est stockée dans le Trousseau macOS et n’est jamais réaffichée." : {
+
+    },
+    "La condition thermique s’est dégradée pendant le test. Laissez refroidir le Mac ou choisissez un modèle plus léger." : {
+
+    },
+    "La réponse a atteint la limite demandée de %lld tokens et peut être incomplète." : {
+
+    },
+    "La suggestion est produite localement par règles. Aucune réponse de modèle n’est lancée automatiquement." : {
+
+    },
+    "La température règle la variété du tirage des prochains tokens. Elle ne mesure pas la température physique du Mac." : {
+
+    },
+    "Lancer A/B" : {
+
+    },
+    "Lancer le banc d’essai" : {
+
+    },
+    "Lancer les répétitions" : {
+
+    },
+    "Le config.json local diffère : %@." : {
+
+    },
+    "Le document et la question seront transmis à %@. Vérifiez qu’ils ne contiennent aucune donnée confidentielle." : {
+
+    },
+    "Le même prompt est exécuté deux fois, en séquence, avec tous les autres réglages identiques." : {
+
+    },
+    "Le miroir d’une question" : {
+
+    },
+    "Le modèle a choisi « %@ » (#%lld)." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Le modèle a choisi « %1$@ » (#%2$lld)."
+          }
+        }
+      }
+    },
+    "Le modèle a répondu" : {
+
+    },
+    "Le modèle est lu depuis le cache local. Aucun téléchargement réseau." : {
+
+    },
+    "Le modèle occupe environ %@ et sera conservé dans le cache local." : {
+
+    },
+    "Le prompt analysé a été conservé dans Tâche et la suggestion a été ajoutée au bloc sélectionné." : {
+
+    },
+    "Le prompt et la réponse réservée tiennent dans la fenêtre." : {
+
+    },
+    "Le prompt sera transmis aux moteurs cloud sélectionnés. Les modèles locaux restent exécutés sur ce Mac." : {
+
+    },
+    "Le prompt utilisateur est le texte saisi. Le tokenizer peut lui ajouter un message système et des balises de conversation avant l’inférence." : {
+
+    },
+    "Le tokenizer ajoute le gabarit de conversation du modèle." : {
+
+    },
+    "Le total complet fait foi : un tokenizer peut fusionner des caractères à la frontière de deux blocs." : {
+
+    },
+    "Lecture de l’état de Private Cloud Compute…" : {
+
+    },
+    "Lecture de l’état du modèle Apple…" : {
+
+    },
+    "Légende des blocs de l’entrée préparée" : {
+
+    },
+    "Les bits et la taille de groupe seront lus dans config.json après vérification du téléchargement." : {
+
+    },
+    "Les blocs sont une aide visuelle. Le texte brut exact reste la source de vérité." : {
+
+    },
+    "Les blocs stables deviennent les instructions de l’agent ; la tâche reste un message utilisateur séparé." : {
+
+    },
+    "Les blocs système et template sont ajoutés par le dépôt du modèle ; ils font partie de l’entrée réelle." : {
+
+    },
+    "Les médias de secours ne sont pas embarqués : leur emplacement attendu est documenté sans donnée réelle d’usager." : {
+
+    },
+    "Les modèles sont exécutés et déchargés l’un après l’autre. Aucun téléchargement automatique." : {
+
+    },
+    "Les prompts et les réponses restent sur ce Mac." : {
+
+    },
+    "Les résultats constituent un indice comparatif sur ce Mac, pas un benchmark universel." : {
+
+    },
+    "Les six blocs" : {
+
+    },
+    "Local — aucun téléchargement et rien ne quitte le Mac" : {
+
+    },
+    "Local — rien ne quitte le Mac" : {
+
+    },
+    "logit %@" : {
+
+    },
+    "macOS %@" : {
+
+    },
+    "Même architecture, même prompt et mêmes réglages : observez le compromis entre taille, mémoire et vitesse." : {
+
+    },
+    "Mémoire de l’app : %@ → %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mémoire de l’app : %1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "Mémoire du Mac" : {
+
+    },
+    "Mémoire nécessaire" : {
+
+    },
+    "Mémoire nécessaire estimée : %@ · %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mémoire nécessaire estimée : %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "mesurée" : {
+
+    },
+    "Mesures %@" : {
+
+    },
+    "Métriques · réseau inclus" : {
+
+    },
+    "Miroir" : {
+
+    },
+    "Mistral API" : {
+
+    },
+    "Mode brut : l’entrée préparée est identique au prompt utilisateur." : {
+
+    },
+    "Mode Formateur" : {
+
+    },
+    "Mode reproductible" : {
+
+    },
+    "Mode vote" : {
+
+    },
+    "Modèle" : {
+
+    },
+    "Modèle MLX" : {
+
+    },
+    "Modèle multimodal" : {
+
+    },
+    "MON MAC" : {
+
+    },
+    "Mon Mac peut-il ?" : {
+
+    },
+    "Mon Mac peut-il faire tourner ce modèle ?" : {
+
+    },
+    "Monter" : {
+
+    },
+    "Moteur" : {
+
+    },
+    "Moteur commun" : {
+
+    },
+    "Moteur par défaut" : {
+
+    },
+    "Moteurs" : {
+
+    },
+    "Moteurs à comparer" : {
+
+    },
+    "MULTIMODAL" : {
+
+    },
+    "non fournie" : {
+
+    },
+    "Non pris en charge par %@ ; ce réglage n’est pas envoyé." : {
+
+    },
+    "Non repéré" : {
+
+    },
+    "Non-déterminisme" : {
+
+    },
+    "Nouvelle clé ou clé de remplacement" : {
+
+    },
+    "Observer la génération" : {
+
+    },
+    "Observez comment un modèle MLX local choisit chaque prochain token parmi ses candidats." : {
+
+    },
+    "Ouvre une documentation contextuelle sans quitter le diagnostic." : {
+
+    },
+    "Ouvrir dans Comparaison A/B" : {
+
+    },
+    "Palier %lld" : {
+
+    },
+    "Palier IA" : {
+
+    },
+    "Palier IA réduit automatiquement la valeur si le prompt préparé et la sortie dépasseraient la fenêtre de contexte." : {
+
+    },
+    "Pic mémoire" : {
+
+    },
+    "Poids annoncés" : {
+
+    },
+    "Points d’attention" : {
+
+    },
+    "Précédent" : {
+
+    },
+    "Premier token" : {
+
+    },
+    "Préparation la veille" : {
+
+    },
+    "Préparer la comparaison A/B" : {
+
+    },
+    "Présent" : {
+
+    },
+    "Présentation" : {
+
+    },
+    "Prêt" : {
+
+    },
+    "Prêt à être exécuté." : {
+
+    },
+    "Probabilités exactes des logits bruts, après pénalités et avant température %@ / top-p %@. La distribution interne après filtrage n’est pas exposée par MLX." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Probabilités exactes des logits bruts, après pénalités et avant température %1$@ / top-p %2$@. La distribution interne après filtrage n’est pas exposée par MLX."
+          }
+        }
+      }
+    },
+    "Prompt à examiner" : {
+
+    },
+    "Prompt commun" : {
+
+    },
+    "Prompt complet : %lld tokens %@ · fenêtre : %lld tokens" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Prompt complet : %1$lld tokens %2$@ · fenêtre : %3$lld tokens"
+          }
+        }
+      }
+    },
+    "Prompt exact" : {
+
+    },
+    "Prompt nu" : {
+
+    },
+    "Prompt réellement assemblé" : {
+
+    },
+    "Prompt utilisateur" : {
+
+    },
+    "Prompts importés depuis : %@. Aucun courriel D10 ne sera ajouté." : {
+
+    },
+    "Protocole identique" : {
+
+    },
+    "Protocole reproductible" : {
+
+    },
+    "Provenance : %@" : {
+
+    },
+    "Purger" : {
+
+    },
+    "Purger %@ ?" : {
+
+    },
+    "Quantification" : {
+
+    },
+    "Quantification : %@ · Licence : %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Quantification : %1$@ · Licence : %2$@"
+          }
+        }
+      }
+    },
+    "Quitter le mode projection" : {
+
+    },
+    "Raisonnement du modèle" : {
+
+    },
+    "Régie des démos" : {
+
+    },
+    "Régie du module 2" : {
+
+    },
+    "Réglages communs aux six paliers" : {
+
+    },
+    "Rejouer avec une autre température" : {
+
+    },
+    "Repérage indicatif par règles locales : aucune note de qualité n’est calculée et aucun texte ne quitte le Mac." : {
+
+    },
+    "Repérez les ingrédients explicites et les formulations à surveiller avant d’interroger un moteur." : {
+
+    },
+    "Repli" : {
+
+    },
+    "Répondre uniquement avec le document, signaler les absences et citer le passage utilisé." : {
+
+    },
+    "Réponse en streaming" : {
+
+    },
+    "Représentation préparée par le tokenizer" : {
+
+    },
+    "Requête" : {
+
+    },
+    "Réserve de sortie : %lld tokens" : {
+
+    },
+    "Réserver %lld tokens pour la réponse" : {
+
+    },
+    "Ressources et performances" : {
+
+    },
+    "Résultats" : {
+
+    },
+    "Résultats masqués : faites votre estimation avant de révéler le compte." : {
+
+    },
+    "Retirer" : {
+
+    },
+    "Révéler les résultats" : {
+
+    },
+    "Revenir à l’affichage normal" : {
+
+    },
+    "Révision" : {
+
+    },
+    "Saisissez le texte transmis au modèle" : {
+
+    },
+    "schéma v%lld" : {
+
+    },
+    "Sélectionnez deux formulations différentes." : {
+
+    },
+    "Séparateurs : %lld tokens" : {
+
+    },
+    "Signaux publics macOS · aucune fréquence estimée" : {
+
+    },
+    "Simulation" : {
+
+    },
+    "Sortie : %lld tokens" : {
+
+    },
+    "Sortie maximale : %lld tokens" : {
+
+    },
+    "Sortie maximale demandée : %lld tokens" : {
+
+    },
+    "Sortie par million de tokens (€)" : {
+
+    },
+    "Sortie réservée" : {
+
+    },
+    "Sous le capot" : {
+
+    },
+    "Suivant" : {
+
+    },
+    "Supprimer" : {
+
+    },
+    "Supprimer les fichiers locaux" : {
+
+    },
+    "Technique du catalogue : %@" : {
+
+    },
+    "Technique du catalogue : %@ · %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Technique du catalogue : %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Technique suggérée : %@" : {
+
+    },
+    "Téléchargement annoncé : %@ · Occupation réelle : %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Téléchargement annoncé : %1$@ · Occupation réelle : %2$@"
+          }
+        }
+      }
+    },
+    "Téléchargement et chargement : %@ · génération mesurée séparément." : {
+
+    },
+    "Téléchargement et vérification" : {
+
+    },
+    "Télécharger" : {
+
+    },
+    "Télécharger %@ ?" : {
+
+    },
+    "Télécharger ce modèle ?" : {
+
+    },
+    "Télécharger et analyser" : {
+
+    },
+    "Télécharger et tester" : {
+
+    },
+    "Télécharger explicitement" : {
+
+    },
+    "Téléchargez d’abord ce modèle." : {
+
+    },
+    "Téléchargez d’abord un modèle depuis Diagnostic." : {
+
+    },
+    "Téléchargez un modèle multimodal depuis Diagnostic." : {
+
+    },
+    "Température" : {
+
+    },
+    "Température %@" : {
+
+    },
+    "Température 0 · graine 42 · chat template actif. Les réponses restent des observations, pas une note générale de qualité." : {
+
+    },
+    "Terminé" : {
+
+    },
+    "Test en cours…" : {
+
+    },
+    "Tester la clé" : {
+
+    },
+    "Tester le modèle Apple" : {
+
+    },
+    "Tester MLX" : {
+
+    },
+    "Texte A" : {
+
+    },
+    "Texte à analyser" : {
+
+    },
+    "Texte B" : {
+
+    },
+    "Thermique" : {
+
+    },
+    "Tirage %lld" : {
+
+    },
+    "Tirage %lld — génération en cours" : {
+
+    },
+    "Token %lld, %@, identifiant %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Token %1$lld, %2$@, identifiant %3$lld"
+          }
+        }
+      }
+    },
+    "Tokenizer" : {
+
+    },
+    "Tokens" : {
+
+    },
+    "Top-p" : {
+
+    },
+    "Top-p %@" : {
+
+    },
+    "Total du prompt : %lld tokens" : {
+
+    },
+    "Tous les modèles connus sont présentés ici. Le téléchargement, le test et la purge restent des actions explicites par modèle." : {
+
+    },
+    "Tout commence ici." : {
+
+    },
+    "Tout effacer" : {
+
+    },
+    "Une estimation pour tout le catalogue, puis un banc d’essai local pour les modèles déjà installés." : {
+
+    },
+    "Une phrase courte, en français" : {
+
+    },
+    "Valeurs de référence vérifiées pour la révision figée. Le fichier local sera validé après le premier téléchargement." : {
+
+    },
+    "Valeurs exactes lues dans le config.json local vérifié." : {
+
+    },
+    "Vérifiez votre environnement et la disponibilité des moteurs Apple et MLX." : {
+
+    },
+    "Vision locale" : {
+
+    },
+    "Voir ce que lit le modèle" : {
+
+    },
+    "Voir exactement le prompt qui sera envoyé" : {
+
+    },
+    "Voir le prompt envoyé" : {
+
+    },
+    "Voir le texte extrait" : {
+
+    },
+    "Voir ma consommation officielle Mistral" : {
+
+    }
+  },
+  "version" : "1.3"
+}

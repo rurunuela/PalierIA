@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "langue": "fr-FR",
+  "titre": "Catalogue des blocs et techniques de prompt — Palier IA",
+  "mise_a_jour": "2026-10-26",
+  "auteur": "Hubo Soft",
+  "sources": [
+    {
+      "nom": "AYI-NEDJIMI/prompt-engineering-fr",
+      "url": "https://huggingface.co/datasets/AYI-NEDJIMI/prompt-engineering-fr",
+      "licence": "Apache-2.0",
+      "usage": "Liste de départ des techniques (zero-shot, few-shot, chain-of-thought, auto-critique, méta-prompt). Textes entièrement réécrits ; aucun score repris."
+    }
+  ],
+  "notes": [
+    "Aucun score d'efficacité : le coût en tokens est calculé par l'app avec le tokenizer du moteur choisi (mesure exacte).",
+    "Les exemples sont fictifs et ne contiennent aucune donnée personnelle.",
+    "Les gabarits utilisent des champs entre accolades, à remplir par l'utilisateur : {champ}."
+  ],
+
+  "blocs": [
+    {
+      "id": "role",
+      "nom": "Rôle",
+      "couleur": "#151515",
+      "ordre": 1,
+      "question": "Qui doit répondre ?",
+      "aide": "Donnez au modèle un rôle ou une expertise : il adapte le vocabulaire, le ton et le niveau de détail.",
+      "exemple": "Tu es agent d'accueil dans une préfecture.",
+      "regles_detection": {
+        "motifs": ["\\btu es\\b", "\\bvous êtes\\b", "\\bagis comme\\b", "\\ben tant qu[e']", "\\bjoue le rôle\\b", "\\bmets-toi à la place\\b"],
+        "suggestion": "Ajoutez un rôle : « Tu es {fonction} dans {organisation}. »"
+      }
+    },
+    {
+      "id": "contexte",
+      "nom": "Contexte",
+      "couleur": "#696969",
+      "ordre": 2,
+      "question": "Dans quelle situation, pour qui ?",
+      "aide": "Décrivez la situation, le destinataire et ce que le modèle ne peut pas deviner.",
+      "exemple": "Un usager a déposé un dossier il y a trois mois et n'a pas eu de réponse. Il est mécontent.",
+      "regles_detection": {
+        "motifs": ["\\bcontexte\\b", "\\bsituation\\b", "\\bdestinataire\\b", "\\b(un|une|l'|cet|cette) ?(usager|usagère|agent|service)s? (a|est|ont|sont|demande)\\b", "\\bpublic\\b", "\\bje (suis|travaille)\\b", "\\bnous (sommes|avons)\\b"],
+        "suggestion": "Précisez la situation et le destinataire : « Contexte : {situation}. Destinataire : {public}. »"
+      }
+    },
+    {
+      "id": "tache",
+      "nom": "Tâche",
+      "couleur": "#f97316",
+      "ordre": 3,
+      "question": "Que doit-il faire, exactement ?",
+      "aide": "Un verbe d'action précis : rédiger, résumer, classer, comparer, reformuler… Une seule tâche principale.",
+      "exemple": "Rédige une réponse à cet usager.",
+      "obligatoire": true,
+      "regles_detection": {
+        "motifs": ["\\b(fais|faites|crée|créez|produis|produisez|réponds|rédige|écris|résume|synthétise|propose|analyse|compare|classe|trie|traduis|reformule|liste|explique|corrige|extrais|identifie|prépare|transforme)\\b"],
+        "suggestion": "Commencez par un verbe d'action : « Rédige… », « Résume… », « Classe… »."
+      }
+    },
+    {
+      "id": "contraintes",
+      "nom": "Contraintes",
+      "couleur": "#c13000",
+      "ordre": 4,
+      "question": "Quelles limites respecter ?",
+      "aide": "Longueur, ton, ce qu'il ne faut pas faire ou promettre, sources autorisées.",
+      "exemple": "Ton courtois et factuel, 5 lignes maximum, sans promettre de délai.",
+      "regles_detection": {
+        "motifs": ["\\bmaximum\\b", "\\bau plus\\b", "\\bpas plus de\\b", "\\bsans\\b", "\\bne (pas|jamais)\\b", "\\bévite\\b", "\\bton\\b", "\\bregistre\\b", "\\bvouvoie", "\\b\\d+ ?(mots|lignes|phrases|caractères|paragraphes)\\b"],
+        "suggestion": "Fixez des limites : longueur, ton, ce qu'il ne faut pas faire. « En {n} lignes maximum, ton {ton}, sans {interdit}. »"
+      }
+    },
+    {
+      "id": "format",
+      "nom": "Format",
+      "couleur": "#751b00",
+      "ordre": 5,
+      "question": "Sous quelle forme ?",
+      "aide": "Précisez la structure attendue : courriel, tableau, liste, plan, objet + corps…",
+      "exemple": "Présente la réponse sous forme de courriel : objet, puis corps du message.",
+      "regles_detection": {
+        "motifs": ["\\btableau\\b", "\\bliste\\b", "\\bpuces\\b", "\\bplan\\b", "\\bsous forme de\\b", "\\bformat\\b", "\\bobjet\\b", "\\bcolonnes?\\b", "\\btitres?\\b", "\\bmarkdown\\b", "\\bjson\\b"],
+        "suggestion": "Indiquez la forme attendue : « Présente le résultat sous forme de {format}. »"
+      }
+    },
+    {
+      "id": "exemples",
+      "nom": "Exemples",
+      "couleur": "#ffc6ab",
+      "ordre": 6,
+      "question": "À quoi ressemble une bonne réponse ?",
+      "aide": "Un ou plusieurs exemples de ce que vous attendez : le modèle imite le style et la structure.",
+      "exemple": "Exemple de réponse attendue : « Madame, Monsieur, nous accusons réception de votre message… »",
+      "regles_detection": {
+        "motifs": ["\\bexemples?\\b", "\\bpar exemple\\b", "\\bvoici (un|une|des)\\b", "\\bentrée ?:", "\\bsortie ?:", "\\bmodèle de réponse\\b"],
+        "suggestion": "Donnez un exemple de réponse attendue, surtout pour un format ou un ton précis."
+      }
+    }
+  ],
+
+  "alertes": [
+    {
+      "id": "trop-court",
+      "type": "longueur",
+      "condition": { "mots_max": 12 },
+      "message": "Prompt très court : le modèle va combler les manques par des suppositions."
+    },
+    {
+      "id": "question-fermee",
+      "type": "biais",
+      "motifs": ["^\\s*(est-ce que|est-il vrai que|n'est-ce pas)", "\\bj'ai raison\\b", "\\btu es d'accord\\b", "\\bconfirme(z)? que\\b"],
+      "message": "Question fermée ou qui attend une confirmation : le modèle tend à aller dans votre sens. Formulez une question ouverte."
+    },
+    {
+      "id": "question-orientee",
+      "type": "biais",
+      "motifs": ["\\bpourquoi (le|la|les|l')[^?]{0,60}\\b(est|sont|nuit|nuisent|échoue|échouent|meilleur|pire|dangereu)"],
+      "message": "La question présuppose la réponse. Demandez plutôt les arguments pour et contre."
+    },
+    {
+      "id": "donnees-personnelles",
+      "type": "confidentialite",
+      "motifs": ["\\b\\d{2}[ .]?\\d{2}[ .]?\\d{2}[ .]?\\d{2}[ .]?\\d{2}\\b", "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}", "\\b[12] ?\\d{2} ?\\d{2} ?\\d{2} ?\\d{3} ?\\d{3}\\b"],
+      "message": "Le prompt semble contenir un numéro de téléphone, une adresse électronique ou un numéro de sécurité sociale. Retirez-les avant d'envoyer à un outil en ligne."
+    }
+  ],
+
+  "techniques": [
+    {
+      "id": "zero-shot",
+      "nom": "Demander directement",
+      "nom_technique": "Zero-shot",
+      "niveau": "débutant",
+      "resume": "On décrit la tâche sans donner d'exemple.",
+      "quand_utiliser": "Tâches simples et courantes : reformuler, résumer un texte court, corriger l'orthographe.",
+      "quand_eviter": "Quand le format ou le ton attendus sont précis : le modèle choisira les siens.",
+      "blocs": ["tache", "contraintes"],
+      "gabarit": "{tâche} {contraintes}",
+      "avant": "Corrige ce texte.",
+      "apres": "Corrige l'orthographe et la grammaire de ce texte, sans changer le sens ni le ton :\n{texte}",
+      "slide": "2.2",
+      "source": "AYI-NEDJIMI/prompt-engineering-fr, tech_001 (réécrit)"
+    },
+    {
+      "id": "few-shot",
+      "nom": "Donner des exemples",
+      "nom_technique": "Few-shot",
+      "niveau": "débutant",
+      "resume": "On montre deux ou trois exemples de la réponse attendue avant la demande.",
+      "quand_utiliser": "Classer, étiqueter, respecter un format ou un style maison.",
+      "quand_eviter": "Quand vous n'avez pas de bons exemples : de mauvais exemples seront imités aussi.",
+      "blocs": ["exemples", "format"],
+      "gabarit": "Voici des exemples :\n{exemple 1} → {résultat 1}\n{exemple 2} → {résultat 2}\n\nFais de même pour :\n{nouvelle entrée}",
+      "avant": "Classe ce courriel d'usager par service.",
+      "apres": "Classe chaque courriel d'usager dans un service : Cartes grises, Permis de conduire, Associations, Autre.\n\nExemples :\n« Je n'ai pas reçu mon certificat d'immatriculation » → Cartes grises\n« Comment déclarer la dissolution de notre association ? » → Associations\n\nCourriel à classer :\n{courriel}",
+      "slide": "2.2",
+      "demo": "D10",
+      "source": "AYI-NEDJIMI/prompt-engineering-fr, tech_002 (réécrit)"
+    },
+    {
+      "id": "etapes",
+      "nom": "Découper en étapes",
+      "nom_technique": "Décomposition / enchaînement de prompts",
+      "niveau": "intermédiaire",
+      "resume": "On divise une tâche complexe en étapes successives, chacune vérifiable.",
+      "quand_utiliser": "Notes de synthèse, analyses de documents longs, tâches où une erreur au début fausse tout.",
+      "quand_eviter": "Tâches courtes : le découpage ajoute du temps sans gain.",
+      "blocs": ["tache", "format"],
+      "gabarit": "Procède en {n} étapes :\n1. {étape 1}\n2. {étape 2}\n3. {étape 3}\nAttends ma validation après chaque étape.",
+      "avant": "Fais une note de synthèse sur ce rapport.",
+      "apres": "Procède en trois étapes :\n1. Liste les cinq idées principales du rapport.\n2. Propose un plan de note en deux parties.\n3. Rédige la note (une page maximum).\nAttends ma validation après chaque étape.\n\nRapport :\n{texte}",
+      "slide": "2.2"
+    },
+    {
+      "id": "raisonnement",
+      "nom": "Faire raisonner",
+      "nom_technique": "Chain-of-Thought",
+      "niveau": "intermédiaire",
+      "resume": "On demande au modèle d'expliciter son raisonnement avant de conclure.",
+      "quand_utiliser": "Calculs, délais, raisonnements à plusieurs conditions, avec un modèle sans mode « réflexion ».",
+      "quand_eviter": "Avec un modèle qui raisonne déjà (mode Think de Le Chat, modèles « Reasoning ») : c'est inutile et plus coûteux.",
+      "blocs": ["tache", "format"],
+      "gabarit": "{question}\nRaisonne étape par étape, puis donne la réponse finale sur une ligne séparée.",
+      "avant": "Quelle est la date limite de réponse pour ce dossier ?",
+      "apres": "Un dossier a été déposé le 15 juillet. Le délai de réponse est de deux mois, suspendu pendant les trois semaines où une pièce manquait. Quelle est la date limite de réponse ?\nRaisonne étape par étape, puis donne la date finale sur une ligne séparée.",
+      "attendu": "6 octobre",
+      "slide": "2.2",
+      "source": "AYI-NEDJIMI/prompt-engineering-fr, tech_003 (réécrit)"
+    },
+    {
+      "id": "auto-verification",
+      "nom": "Faire vérifier",
+      "nom_technique": "Auto-critique",
+      "niveau": "intermédiaire",
+      "resume": "On demande au modèle de relire sa réponse selon des critères, puis de la corriger.",
+      "quand_utiliser": "Textes envoyés à l'extérieur : courriers, réponses à des usagers, notes.",
+      "quand_eviter": "Ne remplace pas votre relecture : le modèle peut valider ses propres erreurs.",
+      "blocs": ["contraintes"],
+      "gabarit": "Relis ta réponse et vérifie : {critère 1}, {critère 2}, {critère 3}. Signale ce que tu corriges, puis donne la version finale.",
+      "avant": "Relis.",
+      "apres": "Relis ta réponse et vérifie : aucune promesse de délai, ton courtois, aucune information inventée sur le dossier. Signale ce que tu corriges, puis donne la version finale.",
+      "slide": "2.2"
+    },
+    {
+      "id": "meta-prompt",
+      "nom": "Faire améliorer son prompt",
+      "nom_technique": "Méta-prompt",
+      "niveau": "débutant",
+      "resume": "On demande à l'IA de réécrire notre prompt avant de l'utiliser.",
+      "quand_utiliser": "Pour démarrer vite, ou pour apprendre ce qui manque à un prompt.",
+      "quand_eviter": "Ne pas accepter la réécriture sans la relire : elle peut inventer du contexte.",
+      "blocs": ["tache"],
+      "gabarit": "Voici un prompt que je veux améliorer :\n« {prompt} »\nRéécris-le en précisant le rôle, le contexte, la tâche, les contraintes et le format. Liste les informations qui te manquent au lieu de les inventer.",
+      "avant": "Fais un courrier pour un usager en retard.",
+      "apres": "Voici un prompt que je veux améliorer :\n« Fais un courrier pour un usager en retard. »\nRéécris-le en précisant le rôle, le contexte, la tâche, les contraintes et le format. Liste les informations qui te manquent au lieu de les inventer.",
+      "slide": "2.2",
+      "demo": "D11"
+    },
+    {
+      "id": "questions-prealables",
+      "nom": "Faire poser des questions",
+      "nom_technique": "Clarification préalable",
+      "niveau": "débutant",
+      "resume": "On demande au modèle de poser ses questions avant de répondre.",
+      "quand_utiliser": "Demandes floues, documents à produire pour la première fois.",
+      "quand_eviter": "Tâches simples où vous savez déjà tout préciser.",
+      "blocs": ["tache", "contraintes"],
+      "gabarit": "{demande}\nAvant de répondre, pose-moi les questions nécessaires (trois au maximum).",
+      "avant": "Prépare l'ordre du jour de la réunion.",
+      "apres": "Prépare l'ordre du jour de la réunion de service de jeudi.\nAvant de répondre, pose-moi les questions nécessaires (trois au maximum).",
+      "slide": "2.2"
+    },
+    {
+      "id": "question-ouverte",
+      "nom": "Formuler sans orienter",
+      "nom_technique": "Neutralisation du biais de formulation",
+      "niveau": "débutant",
+      "resume": "On remplace une question qui présuppose la réponse par une demande d'arguments contradictoires.",
+      "quand_utiliser": "Sujets d'appréciation, décisions, avis : dès que vous avez une opinion de départ.",
+      "quand_eviter": "Questions factuelles simples.",
+      "blocs": ["tache", "format"],
+      "gabarit": "Présente les arguments pour et contre {sujet}, avec pour chacun ses limites. Termine par les points qui restent incertains.",
+      "avant": "Pourquoi le télétravail nuit-il à la cohésion d'équipe ?",
+      "apres": "Présente les effets du télétravail sur la cohésion d'équipe : arguments favorables et défavorables, avec pour chacun ses limites. Termine par les points qui restent incertains.",
+      "slide": "2.4",
+      "demo": "D13"
+    },
+    {
+      "id": "ancrage-document",
+      "nom": "S'appuyer sur un document",
+      "nom_technique": "Ancrage (grounding)",
+      "niveau": "intermédiaire",
+      "resume": "On demande de répondre uniquement à partir d'un document fourni, et de le dire quand l'information n'y est pas.",
+      "quand_utiliser": "Résumer, extraire ou répondre sur un texte de référence public.",
+      "quand_eviter": "Documents internes ou personnels sur un outil non autorisé (voir module 3).",
+      "blocs": ["contexte", "contraintes"],
+      "gabarit": "Réponds uniquement à partir du document ci-dessous. Si l'information n'y figure pas, réponds « Non précisé dans le document ». Cite le passage utilisé.\n\nDocument :\n{texte}\n\nQuestion : {question}",
+      "avant": "Que dit ce texte sur les délais ?",
+      "apres": "Réponds uniquement à partir du document ci-dessous. Si l'information n'y figure pas, réponds « Non précisé dans le document ». Cite le passage utilisé.\n\nDocument :\n{texte}\n\nQuestion : quels délais de traitement ce texte prévoit-il ?",
+      "slide": "2.3",
+      "demo": "D12"
+    }
+  ],
+
+  "escalier_demo": {
+    "id": "D9",
+    "titre": "L'escalier de la réponse à un usager",
+    "paliers": [
+      { "palier": 0, "blocs": ["tache"], "prompt": "Réponds à un usager dont le dossier est en retard." },
+      { "palier": 1, "blocs": ["role", "tache"], "prompt": "Tu es agent d'accueil dans une préfecture. Réponds à un usager dont le dossier est en retard." },
+      { "palier": 2, "blocs": ["role", "contexte", "tache"], "prompt": "Tu es agent d'accueil dans une préfecture. Un usager a déposé un dossier il y a trois mois et n'a pas eu de réponse ; il est mécontent. Rédige une réponse à cet usager." },
+      { "palier": 3, "blocs": ["role", "contexte", "tache", "contraintes"], "prompt": "Tu es agent d'accueil dans une préfecture. Un usager a déposé un dossier il y a trois mois et n'a pas eu de réponse ; il est mécontent. Rédige une réponse à cet usager. Ton courtois et factuel, 5 lignes maximum, sans promettre de délai." },
+      { "palier": 4, "blocs": ["role", "contexte", "tache", "contraintes", "format"], "prompt": "Tu es agent d'accueil dans une préfecture. Un usager a déposé un dossier il y a trois mois et n'a pas eu de réponse ; il est mécontent. Rédige une réponse à cet usager. Ton courtois et factuel, 5 lignes maximum, sans promettre de délai. Présente-la sous forme de courriel : objet, puis corps du message." },
+      { "palier": 5, "blocs": ["role", "contexte", "tache", "contraintes", "format", "exemples"], "prompt": "Tu es agent d'accueil dans une préfecture. Un usager a déposé un dossier il y a trois mois et n'a pas eu de réponse ; il est mécontent. Rédige une réponse à cet usager. Ton courtois et factuel, 5 lignes maximum, sans promettre de délai. Présente-la sous forme de courriel : objet, puis corps du message. Exemple de ton attendu : « Madame, Monsieur, nous avons bien reçu votre message et comprenons votre attente. »" }
+    ]
+  }
+}

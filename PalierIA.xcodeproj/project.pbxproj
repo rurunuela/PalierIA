@@ -1,0 +1,945 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		046E0E6D2057A55E9B83BB57 /* StaircaseDemoStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1BE0AE55B01494C44EB939 /* StaircaseDemoStoreTests.swift */; };
+		0A6DBC393345E61A74D4A2AC /* EngineModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204B3556B8D9E9CDD9756389 /* EngineModelsTests.swift */; };
+		1783D50204A7FD1B805F967E /* GenerationSettingsGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EC32C5706712199B854A463 /* GenerationSettingsGuide.swift */; };
+		1817EB1FAC15D40F0625C1AC /* PromptComposerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C1EF151E0BFE3C43BAC837F /* PromptComposerTests.swift */; };
+		29006F2624BAB151D12BE27E /* PromptAnalysisTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651C018FCDAA18D2B05398BF /* PromptAnalysisTests.swift */; };
+		2CE0371D863D2073E9B31BFC /* ProjectionModeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEE5DAB6598D9A481121FD4B /* ProjectionModeUITests.swift */; };
+		2EFDE33CDD9B4BBD1E11FC06 /* MacCapabilityLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56167241962D7B65EDF89FC3 /* MacCapabilityLabView.swift */; };
+		2F024FAB3343C04BD064C949 /* DemoOperatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC18AFC4C589AAEAE57EBD69 /* DemoOperatorView.swift */; };
+		34F4545BDD5B14432B8B772E /* QuantizationLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAEFC26E8E5AEFDBCD45019D /* QuantizationLabView.swift */; };
+		38FBDD93E8A67F3F6CF3289E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F50D6426EA740A42E7838C30 /* Localizable.xcstrings */; };
+		4007EDF71E6251ED5E2F851C /* DiagnosticHelp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F602DA69E5E3C8FB8026A0B /* DiagnosticHelp.swift */; };
+		46C13926FE090D46B50A11B9 /* PalierKit in Frameworks */ = {isa = PBXBuildFile; productRef = 577FD0860A8813B170E5DB51 /* PalierKit */; };
+		4EFA451B24DABD0D2987F316 /* DemonstrationExecutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDC0E2D672B8E7C0C6BF0EE /* DemonstrationExecutionTests.swift */; };
+		50C5E7943F5C6E9055E85F6C /* ProbeOutput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91572A3C6C8151E4408EA118 /* ProbeOutput.swift */; };
+		52DAFDD09B7AFEEA67D47A88 /* ABComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1AEA99BAFB83BFD86D92F19 /* ABComparisonView.swift */; };
+		58C4FD18799F61E618C5C264 /* PalierKit in Frameworks */ = {isa = PBXBuildFile; productRef = 41DCE13CCA51EF062014B553 /* PalierKit */; };
+		593D896A66565600B738E3C3 /* MistralPromptExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9583D10C597BE60AE6B0AA0 /* MistralPromptExecutor.swift */; };
+		608A52321E1BD7BE832DD5F5 /* MistralSettingsServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B711953F2D137DA85DD0B2 /* MistralSettingsServices.swift */; };
+		637868A61AEF576E2865E609 /* PromptTechniqueCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F1EA9DBBF57B97C187F51D6 /* PromptTechniqueCatalogTests.swift */; };
+		689A8B0DA0E563F30913F6F2 /* AgentInstructionExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79529FFDA351680BEEC8344B /* AgentInstructionExportTests.swift */; };
+		74E6266761FE81E1E3BE7A62 /* EngineSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23A689CB05197BDF91D8A47 /* EngineSettings.swift */; };
+		76C68421041B979169D4FD23 /* LocalVisionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2420904A3F1201B6C2670B3B /* LocalVisionView.swift */; };
+		790F02D7311376E17458B5C1 /* DiagnosticTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9DB7FCE28F3E6699523C463 /* DiagnosticTests.swift */; };
+		816652EB7C0382B37E5F50A8 /* AppNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA548A6D0D52533B14996599 /* AppNavigation.swift */; };
+		837C1B2B304529A16CC46C04 /* TokensView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA876FDF8C9BEE02C544027 /* TokensView.swift */; };
+		8C79CA72D3B8DCD1DA920989 /* MirrorPromptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD129260A55A3E074B772F8B /* MirrorPromptView.swift */; };
+		8D0CD9B34271C0843D6FAFF9 /* DocumentModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D977AE23C330DD724958A386 /* DocumentModeView.swift */; };
+		924E7D94131E7155713A1BC7 /* PalierIA-InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6E21A547AC0C10056B3E1195 /* PalierIA-InfoPlist.xcstrings */; };
+		983655D1E595077C97C9D174 /* PalierKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5EAC02B9D100CE1B08EE55D1 /* PalierKit */; };
+		99C864F49013A03DDF01B470 /* ResourceDiagnosticCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8492E9D97BED34086AD7624A /* ResourceDiagnosticCard.swift */; };
+		9B1DD98657D03A3ED4FC0787 /* MirrorPromptTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0E1177B33F22979F1D1E36 /* MirrorPromptTests.swift */; };
+		9C0CC261B9A7A5B47F9853B0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F780C1E5D9D3516D36AB2BB2 /* SettingsView.swift */; };
+		9F025137E49F0B076CAC78C2 /* AppNavigationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA985A9E504AE463709D7DA8 /* AppNavigationTests.swift */; };
+		9F7544EAD3F588D7DA89100E /* UnderHoodLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB22C16F1997E7047DC34A83 /* UnderHoodLabView.swift */; };
+		A60DBC7EB341C38063C267B4 /* DiagnosticView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF54113F5FF36A6393686A7 /* DiagnosticView.swift */; };
+		AFBEB12BE547B9484D264F7A /* MistralCloudView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71388F6DEBCD6F2446B332BB /* MistralCloudView.swift */; };
+		B121F6894A0A5171829A982D /* DiagnosticConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F986B0FD197A60A2FAA1EC1 /* DiagnosticConfigurationTests.swift */; };
+		B12BC3B300F68470A4926364 /* PromptAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5AAA24DB49A1500ACBD973 /* PromptAnalysisView.swift */; };
+		B63B724D25D6400E79C4F411 /* PalierIATests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF597BDC6F01E79FACBA2DA /* PalierIATests.swift */; };
+		BA76E1627CFDCD3BC57B38E7 /* ContextWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00DB3CCD8964050723891C73 /* ContextWindowTests.swift */; };
+		BF1D0C2CE74EFE910B9586D3 /* DocumentModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AB9A252492D309C7C6640C5 /* DocumentModeTests.swift */; };
+		C1DCA98FCF026F461056CF89 /* PromptExecutionModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B2AD514A4C6CCE609995014 /* PromptExecutionModelsTests.swift */; };
+		C5E2F06525AA20E73BC63430 /* PalierIAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28CF51EE33CFDB7D92E54E12 /* PalierIAApp.swift */; };
+		C872A3252653776B2877FB02 /* ExecutionInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5DBD1F0FD8419E9E026FAB9 /* ExecutionInspector.swift */; };
+		CAA8F202444D0EF7125BE3B7 /* AppEngineRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1544B3DACBAECDC58AE4D39D /* AppEngineRegistry.swift */; };
+		D75481E35E87789724B56A88 /* PromptComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B17AE6325B6D3693865FE2 /* PromptComposerView.swift */; };
+		DCBF55E6587D38821F3FB4BC /* DemoOperatorGuideTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E4C80639AE080325F6B57B /* DemoOperatorGuideTests.swift */; };
+		DE0D3C8EE1FF57E02D9AFC6E /* DiagnosticCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 633A5CDD48F7810DD20BF571 /* DiagnosticCards.swift */; };
+		E49C6D6876527DBFB27DACD6 /* StaircaseDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC56237F238AAFC39984BD /* StaircaseDemoView.swift */; };
+		ED634E2E296D9A0C7F4B2B98 /* ABComparisonStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2B21945E08713D29A5382B /* ABComparisonStoreTests.swift */; };
+		F446B1C61C2C688A3F9DCD0A /* ProjectionMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CDD2D3D668979CC5B63C39B /* ProjectionMode.swift */; };
+		FE86A3FF75FA3CC162728FE4 /* ModuleOneViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58077D033BCE0B8EAEF2FEAB /* ModuleOneViews.swift */; };
+		FED65F6CC5708C1E7D76184E /* TokenizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537C6058450405640985314D /* TokenizationTests.swift */; };
+		FF12316B646BF60EE3EA5AD4 /* PublicDocumentationPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D78F95EB865371BE3DF15C0 /* PublicDocumentationPreviews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		35EF0DD064293A457EAA9A1C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 28D809E24C3374CB6F36683C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 788D0CA145D0B59B79182873;
+			remoteInfo = PalierIA;
+		};
+		6E181658F3803B8B89E779A4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 28D809E24C3374CB6F36683C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 788D0CA145D0B59B79182873;
+			remoteInfo = PalierIA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00DB3CCD8964050723891C73 /* ContextWindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextWindowTests.swift; sourceTree = "<group>"; };
+		0EC32C5706712199B854A463 /* GenerationSettingsGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettingsGuide.swift; sourceTree = "<group>"; };
+		13B711953F2D137DA85DD0B2 /* MistralSettingsServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistralSettingsServices.swift; sourceTree = "<group>"; };
+		1544B3DACBAECDC58AE4D39D /* AppEngineRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEngineRegistry.swift; sourceTree = "<group>"; };
+		1C1EF151E0BFE3C43BAC837F /* PromptComposerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptComposerTests.swift; sourceTree = "<group>"; };
+		1F602DA69E5E3C8FB8026A0B /* DiagnosticHelp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticHelp.swift; sourceTree = "<group>"; };
+		1F986B0FD197A60A2FAA1EC1 /* DiagnosticConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticConfigurationTests.swift; sourceTree = "<group>"; };
+		204B3556B8D9E9CDD9756389 /* EngineModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineModelsTests.swift; sourceTree = "<group>"; };
+		22CC56237F238AAFC39984BD /* StaircaseDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaircaseDemoView.swift; sourceTree = "<group>"; };
+		2420904A3F1201B6C2670B3B /* LocalVisionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalVisionView.swift; sourceTree = "<group>"; };
+		28CF51EE33CFDB7D92E54E12 /* PalierIAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalierIAApp.swift; sourceTree = "<group>"; };
+		2B2AD514A4C6CCE609995014 /* PromptExecutionModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptExecutionModelsTests.swift; sourceTree = "<group>"; };
+		2CA876FDF8C9BEE02C544027 /* TokensView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokensView.swift; sourceTree = "<group>"; };
+		3B5AAA24DB49A1500ACBD973 /* PromptAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptAnalysisView.swift; sourceTree = "<group>"; };
+		3D78F95EB865371BE3DF15C0 /* PublicDocumentationPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicDocumentationPreviews.swift; sourceTree = "<group>"; };
+		3F3A97954637B30EECE74CDD /* PalierIAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PalierIAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		42E4C80639AE080325F6B57B /* DemoOperatorGuideTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoOperatorGuideTests.swift; sourceTree = "<group>"; };
+		537C6058450405640985314D /* TokenizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenizationTests.swift; sourceTree = "<group>"; };
+		56167241962D7B65EDF89FC3 /* MacCapabilityLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCapabilityLabView.swift; sourceTree = "<group>"; };
+		58077D033BCE0B8EAEF2FEAB /* ModuleOneViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleOneViews.swift; sourceTree = "<group>"; };
+		633A5CDD48F7810DD20BF571 /* DiagnosticCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticCards.swift; sourceTree = "<group>"; };
+		651C018FCDAA18D2B05398BF /* PromptAnalysisTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptAnalysisTests.swift; sourceTree = "<group>"; };
+		6AB9A252492D309C7C6640C5 /* DocumentModeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentModeTests.swift; sourceTree = "<group>"; };
+		6CDD2D3D668979CC5B63C39B /* ProjectionMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectionMode.swift; sourceTree = "<group>"; };
+		6E21A547AC0C10056B3E1195 /* PalierIA-InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = "PalierIA-InfoPlist.xcstrings"; sourceTree = "<group>"; };
+		71388F6DEBCD6F2446B332BB /* MistralCloudView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistralCloudView.swift; sourceTree = "<group>"; };
+		79529FFDA351680BEEC8344B /* AgentInstructionExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentInstructionExportTests.swift; sourceTree = "<group>"; };
+		7D63321427529BE4772F5714 /* PalierKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PalierKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8492E9D97BED34086AD7624A /* ResourceDiagnosticCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceDiagnosticCard.swift; sourceTree = "<group>"; };
+		8B1BE0AE55B01494C44EB939 /* StaircaseDemoStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaircaseDemoStoreTests.swift; sourceTree = "<group>"; };
+		8D1C18C6BE6A44D6F3F33599 /* PalierIATests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PalierIATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91572A3C6C8151E4408EA118 /* ProbeOutput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeOutput.swift; sourceTree = "<group>"; };
+		9AF597BDC6F01E79FACBA2DA /* PalierIATests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalierIATests.swift; sourceTree = "<group>"; };
+		9F1EA9DBBF57B97C187F51D6 /* PromptTechniqueCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptTechniqueCatalogTests.swift; sourceTree = "<group>"; };
+		A1AEA99BAFB83BFD86D92F19 /* ABComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABComparisonView.swift; sourceTree = "<group>"; };
+		A5DBD1F0FD8419E9E026FAB9 /* ExecutionInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExecutionInspector.swift; sourceTree = "<group>"; };
+		AA0E1177B33F22979F1D1E36 /* MirrorPromptTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorPromptTests.swift; sourceTree = "<group>"; };
+		AA548A6D0D52533B14996599 /* AppNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigation.swift; sourceTree = "<group>"; };
+		AB22C16F1997E7047DC34A83 /* UnderHoodLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnderHoodLabView.swift; sourceTree = "<group>"; };
+		BBF54113F5FF36A6393686A7 /* DiagnosticView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticView.swift; sourceTree = "<group>"; };
+		BD129260A55A3E074B772F8B /* MirrorPromptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorPromptView.swift; sourceTree = "<group>"; };
+		C1F44A1E7BE219D8D7FCF617 /* PalierIA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PalierIA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C23A689CB05197BDF91D8A47 /* EngineSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineSettings.swift; sourceTree = "<group>"; };
+		CBDC0E2D672B8E7C0C6BF0EE /* DemonstrationExecutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemonstrationExecutionTests.swift; sourceTree = "<group>"; };
+		CC18AFC4C589AAEAE57EBD69 /* DemoOperatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoOperatorView.swift; sourceTree = "<group>"; };
+		CC8DAA617E08E646C66AB446 /* PalierIA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PalierIA.entitlements; sourceTree = "<group>"; };
+		D9583D10C597BE60AE6B0AA0 /* MistralPromptExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistralPromptExecutor.swift; sourceTree = "<group>"; };
+		D977AE23C330DD724958A386 /* DocumentModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentModeView.swift; sourceTree = "<group>"; };
+		DA2B21945E08713D29A5382B /* ABComparisonStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABComparisonStoreTests.swift; sourceTree = "<group>"; };
+		EAEFC26E8E5AEFDBCD45019D /* QuantizationLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuantizationLabView.swift; sourceTree = "<group>"; };
+		F4B17AE6325B6D3693865FE2 /* PromptComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptComposerView.swift; sourceTree = "<group>"; };
+		F50D6426EA740A42E7838C30 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F780C1E5D9D3516D36AB2BB2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F8C804560DF280B772ADCF0D /* PalierKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PalierKit; path = Packages/PalierKit; sourceTree = SOURCE_ROOT; };
+		F9DB7FCE28F3E6699523C463 /* DiagnosticTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticTests.swift; sourceTree = "<group>"; };
+		FA985A9E504AE463709D7DA8 /* AppNavigationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigationTests.swift; sourceTree = "<group>"; };
+		FEE5DAB6598D9A481121FD4B /* ProjectionModeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectionModeUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9EF185B8F756617F2BF41708 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58C4FD18799F61E618C5C264 /* PalierKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEF39C50389B75C7925788E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				983655D1E595077C97C9D174 /* PalierKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFB6DE0AFEFB2EE14058520C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46C13926FE090D46B50A11B9 /* PalierKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13073B5B09D62178F2726988 /* AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FEE5DAB6598D9A481121FD4B /* ProjectionModeUITests.swift */,
+			);
+			path = AppUITests;
+			sourceTree = "<group>";
+		};
+		166AE0B15F53C49498901413 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1F44A1E7BE219D8D7FCF617 /* PalierIA.app */,
+				8D1C18C6BE6A44D6F3F33599 /* PalierIATests.xctest */,
+				3F3A97954637B30EECE74CDD /* PalierIAUITests.xctest */,
+				7D63321427529BE4772F5714 /* PalierKitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1866B47CD7A70DECDB93CC1D /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				5C3BEAB9D7AA108E5D61A71E /* Diagnostics */,
+				68B8034B582DC9B7EEE742C3 /* Engines */,
+				343018450DC267822B766479 /* Labs */,
+				A8D752C10A7A9731DAE6D66F /* Prompts */,
+				D1CB9FD0B3994728B8CE0490 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		294A1F5664EE6B83B67412CA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F50D6426EA740A42E7838C30 /* Localizable.xcstrings */,
+				6E21A547AC0C10056B3E1195 /* PalierIA-InfoPlist.xcstrings */,
+				CC8DAA617E08E646C66AB446 /* PalierIA.entitlements */,
+				869EC9B7046EC921EF5965AB /* Application */,
+				1866B47CD7A70DECDB93CC1D /* Features */,
+				97DF17B004CFD76BBD5AE1B8 /* PreviewSupport */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2D88D1575F7EF8DAB41A7F89 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F8C804560DF280B772ADCF0D /* PalierKit */,
+				A6F2440AB9915E1B56B84E68 /* PalierKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		343018450DC267822B766479 /* Labs */ = {
+			isa = PBXGroup;
+			children = (
+				A1AEA99BAFB83BFD86D92F19 /* ABComparisonView.swift */,
+				CC18AFC4C589AAEAE57EBD69 /* DemoOperatorView.swift */,
+				A5DBD1F0FD8419E9E026FAB9 /* ExecutionInspector.swift */,
+				0EC32C5706712199B854A463 /* GenerationSettingsGuide.swift */,
+				2420904A3F1201B6C2670B3B /* LocalVisionView.swift */,
+				56167241962D7B65EDF89FC3 /* MacCapabilityLabView.swift */,
+				58077D033BCE0B8EAEF2FEAB /* ModuleOneViews.swift */,
+				EAEFC26E8E5AEFDBCD45019D /* QuantizationLabView.swift */,
+				22CC56237F238AAFC39984BD /* StaircaseDemoView.swift */,
+				AB22C16F1997E7047DC34A83 /* UnderHoodLabView.swift */,
+			);
+			path = Labs;
+			sourceTree = "<group>";
+		};
+		5C3BEAB9D7AA108E5D61A71E /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				633A5CDD48F7810DD20BF571 /* DiagnosticCards.swift */,
+				1F602DA69E5E3C8FB8026A0B /* DiagnosticHelp.swift */,
+				BBF54113F5FF36A6393686A7 /* DiagnosticView.swift */,
+				91572A3C6C8151E4408EA118 /* ProbeOutput.swift */,
+				8492E9D97BED34086AD7624A /* ResourceDiagnosticCard.swift */,
+			);
+			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		68B8034B582DC9B7EEE742C3 /* Engines */ = {
+			isa = PBXGroup;
+			children = (
+				1544B3DACBAECDC58AE4D39D /* AppEngineRegistry.swift */,
+				C23A689CB05197BDF91D8A47 /* EngineSettings.swift */,
+				71388F6DEBCD6F2446B332BB /* MistralCloudView.swift */,
+				D9583D10C597BE60AE6B0AA0 /* MistralPromptExecutor.swift */,
+				13B711953F2D137DA85DD0B2 /* MistralSettingsServices.swift */,
+			);
+			path = Engines;
+			sourceTree = "<group>";
+		};
+		6B1ABB0C4F30B978EFFD624E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A1BB5A206D86B518BCD5BFDA /* PalierKitTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		869EC9B7046EC921EF5965AB /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				AA548A6D0D52533B14996599 /* AppNavigation.swift */,
+				28CF51EE33CFDB7D92E54E12 /* PalierIAApp.swift */,
+				6CDD2D3D668979CC5B63C39B /* ProjectionMode.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		97DF17B004CFD76BBD5AE1B8 /* PreviewSupport */ = {
+			isa = PBXGroup;
+			children = (
+				3D78F95EB865371BE3DF15C0 /* PublicDocumentationPreviews.swift */,
+			);
+			path = PreviewSupport;
+			sourceTree = "<group>";
+		};
+		9E18AA0A5C4DEE18F7DC38E9 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				FA985A9E504AE463709D7DA8 /* AppNavigationTests.swift */,
+				9AF597BDC6F01E79FACBA2DA /* PalierIATests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		A1BB5A206D86B518BCD5BFDA /* PalierKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				DA2B21945E08713D29A5382B /* ABComparisonStoreTests.swift */,
+				79529FFDA351680BEEC8344B /* AgentInstructionExportTests.swift */,
+				00DB3CCD8964050723891C73 /* ContextWindowTests.swift */,
+				CBDC0E2D672B8E7C0C6BF0EE /* DemonstrationExecutionTests.swift */,
+				42E4C80639AE080325F6B57B /* DemoOperatorGuideTests.swift */,
+				1F986B0FD197A60A2FAA1EC1 /* DiagnosticConfigurationTests.swift */,
+				F9DB7FCE28F3E6699523C463 /* DiagnosticTests.swift */,
+				6AB9A252492D309C7C6640C5 /* DocumentModeTests.swift */,
+				204B3556B8D9E9CDD9756389 /* EngineModelsTests.swift */,
+				AA0E1177B33F22979F1D1E36 /* MirrorPromptTests.swift */,
+				651C018FCDAA18D2B05398BF /* PromptAnalysisTests.swift */,
+				1C1EF151E0BFE3C43BAC837F /* PromptComposerTests.swift */,
+				2B2AD514A4C6CCE609995014 /* PromptExecutionModelsTests.swift */,
+				9F1EA9DBBF57B97C187F51D6 /* PromptTechniqueCatalogTests.swift */,
+				8B1BE0AE55B01494C44EB939 /* StaircaseDemoStoreTests.swift */,
+				537C6058450405640985314D /* TokenizationTests.swift */,
+			);
+			path = PalierKitTests;
+			sourceTree = "<group>";
+		};
+		A6F2440AB9915E1B56B84E68 /* PalierKit */ = {
+			isa = PBXGroup;
+			children = (
+				6B1ABB0C4F30B978EFFD624E /* Tests */,
+			);
+			path = PalierKit;
+			sourceTree = "<group>";
+		};
+		A8D752C10A7A9731DAE6D66F /* Prompts */ = {
+			isa = PBXGroup;
+			children = (
+				D977AE23C330DD724958A386 /* DocumentModeView.swift */,
+				BD129260A55A3E074B772F8B /* MirrorPromptView.swift */,
+				3B5AAA24DB49A1500ACBD973 /* PromptAnalysisView.swift */,
+				F4B17AE6325B6D3693865FE2 /* PromptComposerView.swift */,
+				2CA876FDF8C9BEE02C544027 /* TokensView.swift */,
+			);
+			path = Prompts;
+			sourceTree = "<group>";
+		};
+		D1CB9FD0B3994728B8CE0490 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F780C1E5D9D3516D36AB2BB2 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D3E13C3104AF759625CCA1D4 = {
+			isa = PBXGroup;
+			children = (
+				294A1F5664EE6B83B67412CA /* App */,
+				9E18AA0A5C4DEE18F7DC38E9 /* AppTests */,
+				13073B5B09D62178F2726988 /* AppUITests */,
+				2D88D1575F7EF8DAB41A7F89 /* Packages */,
+				166AE0B15F53C49498901413 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FBFF0453EBA0AAEE11499E4 /* PalierIATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D784A71DB4BB1BB7976FCD08 /* Build configuration list for PBXNativeTarget "PalierIATests" */;
+			buildPhases = (
+				70F95D836B6DC3F74A637620 /* Sources */,
+				9EF185B8F756617F2BF41708 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C005DE4A96E7F1C1B0E4E5C /* PBXTargetDependency */,
+			);
+			name = PalierIATests;
+			packageProductDependencies = (
+				41DCE13CCA51EF062014B553 /* PalierKit */,
+			);
+			productName = PalierIATests;
+			productReference = 8D1C18C6BE6A44D6F3F33599 /* PalierIATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		552A2394D7EF52BDA514E9E0 /* PalierKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1EBC3C2273F35BFC4443D413 /* Build configuration list for PBXNativeTarget "PalierKitTests" */;
+			buildPhases = (
+				AFA3FB349D169B164E96DFB7 /* Sources */,
+				BEF39C50389B75C7925788E9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PalierKitTests;
+			packageProductDependencies = (
+				5EAC02B9D100CE1B08EE55D1 /* PalierKit */,
+			);
+			productName = PalierKitTests;
+			productReference = 7D63321427529BE4772F5714 /* PalierKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		788D0CA145D0B59B79182873 /* PalierIA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D6EC67319255E178736C083 /* Build configuration list for PBXNativeTarget "PalierIA" */;
+			buildPhases = (
+				E7A12FEE0E646B75312E86AE /* Sources */,
+				A06F35817B80D641DA3A3486 /* Resources */,
+				CFB6DE0AFEFB2EE14058520C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PalierIA;
+			packageProductDependencies = (
+				577FD0860A8813B170E5DB51 /* PalierKit */,
+			);
+			productName = PalierIA;
+			productReference = C1F44A1E7BE219D8D7FCF617 /* PalierIA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0ED2240762ADDF8D97E2F63 /* PalierIAUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A5457E35AF974768327E83C /* Build configuration list for PBXNativeTarget "PalierIAUITests" */;
+			buildPhases = (
+				187AB5769A30A90C2F266161 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				862BF0FF13A444272324798C /* PBXTargetDependency */,
+			);
+			name = PalierIAUITests;
+			packageProductDependencies = (
+			);
+			productName = PalierIAUITests;
+			productReference = 3F3A97954637B30EECE74CDD /* PalierIAUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		28D809E24C3374CB6F36683C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					3FBFF0453EBA0AAEE11499E4 = {
+						ProvisioningStyle = Automatic;
+					};
+					552A2394D7EF52BDA514E9E0 = {
+						ProvisioningStyle = Automatic;
+					};
+					788D0CA145D0B59B79182873 = {
+						ProvisioningStyle = Automatic;
+					};
+					A0ED2240762ADDF8D97E2F63 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 788D0CA145D0B59B79182873;
+					};
+				};
+			};
+			buildConfigurationList = 0164AF702ABB1CD46476037B /* Build configuration list for PBXProject "PalierIA" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				fr,
+			);
+			mainGroup = D3E13C3104AF759625CCA1D4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6E5D18BA2B19FDCD76359C30 /* XCLocalSwiftPackageReference "Packages/PalierKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 166AE0B15F53C49498901413 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				788D0CA145D0B59B79182873 /* PalierIA */,
+				552A2394D7EF52BDA514E9E0 /* PalierKitTests */,
+				3FBFF0453EBA0AAEE11499E4 /* PalierIATests */,
+				A0ED2240762ADDF8D97E2F63 /* PalierIAUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A06F35817B80D641DA3A3486 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38FBDD93E8A67F3F6CF3289E /* Localizable.xcstrings in Resources */,
+				924E7D94131E7155713A1BC7 /* PalierIA-InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		187AB5769A30A90C2F266161 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2CE0371D863D2073E9B31BFC /* ProjectionModeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70F95D836B6DC3F74A637620 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F025137E49F0B076CAC78C2 /* AppNavigationTests.swift in Sources */,
+				B63B724D25D6400E79C4F411 /* PalierIATests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFA3FB349D169B164E96DFB7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED634E2E296D9A0C7F4B2B98 /* ABComparisonStoreTests.swift in Sources */,
+				689A8B0DA0E563F30913F6F2 /* AgentInstructionExportTests.swift in Sources */,
+				BA76E1627CFDCD3BC57B38E7 /* ContextWindowTests.swift in Sources */,
+				DCBF55E6587D38821F3FB4BC /* DemoOperatorGuideTests.swift in Sources */,
+				4EFA451B24DABD0D2987F316 /* DemonstrationExecutionTests.swift in Sources */,
+				B121F6894A0A5171829A982D /* DiagnosticConfigurationTests.swift in Sources */,
+				790F02D7311376E17458B5C1 /* DiagnosticTests.swift in Sources */,
+				BF1D0C2CE74EFE910B9586D3 /* DocumentModeTests.swift in Sources */,
+				0A6DBC393345E61A74D4A2AC /* EngineModelsTests.swift in Sources */,
+				9B1DD98657D03A3ED4FC0787 /* MirrorPromptTests.swift in Sources */,
+				29006F2624BAB151D12BE27E /* PromptAnalysisTests.swift in Sources */,
+				1817EB1FAC15D40F0625C1AC /* PromptComposerTests.swift in Sources */,
+				C1DCA98FCF026F461056CF89 /* PromptExecutionModelsTests.swift in Sources */,
+				637868A61AEF576E2865E609 /* PromptTechniqueCatalogTests.swift in Sources */,
+				046E0E6D2057A55E9B83BB57 /* StaircaseDemoStoreTests.swift in Sources */,
+				FED65F6CC5708C1E7D76184E /* TokenizationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7A12FEE0E646B75312E86AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52DAFDD09B7AFEEA67D47A88 /* ABComparisonView.swift in Sources */,
+				CAA8F202444D0EF7125BE3B7 /* AppEngineRegistry.swift in Sources */,
+				816652EB7C0382B37E5F50A8 /* AppNavigation.swift in Sources */,
+				2F024FAB3343C04BD064C949 /* DemoOperatorView.swift in Sources */,
+				DE0D3C8EE1FF57E02D9AFC6E /* DiagnosticCards.swift in Sources */,
+				4007EDF71E6251ED5E2F851C /* DiagnosticHelp.swift in Sources */,
+				A60DBC7EB341C38063C267B4 /* DiagnosticView.swift in Sources */,
+				8D0CD9B34271C0843D6FAFF9 /* DocumentModeView.swift in Sources */,
+				74E6266761FE81E1E3BE7A62 /* EngineSettings.swift in Sources */,
+				C872A3252653776B2877FB02 /* ExecutionInspector.swift in Sources */,
+				1783D50204A7FD1B805F967E /* GenerationSettingsGuide.swift in Sources */,
+				76C68421041B979169D4FD23 /* LocalVisionView.swift in Sources */,
+				2EFDE33CDD9B4BBD1E11FC06 /* MacCapabilityLabView.swift in Sources */,
+				8C79CA72D3B8DCD1DA920989 /* MirrorPromptView.swift in Sources */,
+				AFBEB12BE547B9484D264F7A /* MistralCloudView.swift in Sources */,
+				593D896A66565600B738E3C3 /* MistralPromptExecutor.swift in Sources */,
+				608A52321E1BD7BE832DD5F5 /* MistralSettingsServices.swift in Sources */,
+				FE86A3FF75FA3CC162728FE4 /* ModuleOneViews.swift in Sources */,
+				C5E2F06525AA20E73BC63430 /* PalierIAApp.swift in Sources */,
+				50C5E7943F5C6E9055E85F6C /* ProbeOutput.swift in Sources */,
+				F446B1C61C2C688A3F9DCD0A /* ProjectionMode.swift in Sources */,
+				B12BC3B300F68470A4926364 /* PromptAnalysisView.swift in Sources */,
+				D75481E35E87789724B56A88 /* PromptComposerView.swift in Sources */,
+				FF12316B646BF60EE3EA5AD4 /* PublicDocumentationPreviews.swift in Sources */,
+				34F4545BDD5B14432B8B772E /* QuantizationLabView.swift in Sources */,
+				99C864F49013A03DDF01B470 /* ResourceDiagnosticCard.swift in Sources */,
+				9C0CC261B9A7A5B47F9853B0 /* SettingsView.swift in Sources */,
+				E49C6D6876527DBFB27DACD6 /* StaircaseDemoView.swift in Sources */,
+				837C1B2B304529A16CC46C04 /* TokensView.swift in Sources */,
+				9F7544EAD3F588D7DA89100E /* UnderHoodLabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C005DE4A96E7F1C1B0E4E5C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 788D0CA145D0B59B79182873 /* PalierIA */;
+			targetProxy = 35EF0DD064293A457EAA9A1C /* PBXContainerItemProxy */;
+		};
+		862BF0FF13A444272324798C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 788D0CA145D0B59B79182873 /* PalierIA */;
+			targetProxy = 6E181658F3803B8B89E779A4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0EBFBE8D54F177CCFF39A61E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/PalierIA.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Palier IA";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIA;
+				PRODUCT_NAME = PalierIA;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		16B66A71AD433C8FEEED042D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIATests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PalierIA.app/Contents/MacOS/PalierIA";
+			};
+			name = Debug;
+		};
+		2240E7B5230BEB17EE3476BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		26574DD21EA8C3828EEF7244 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIATests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PalierIA.app/Contents/MacOS/PalierIA";
+			};
+			name = Release;
+		};
+		46C5326B14BC0CEBAEF0812D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIAUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = PalierIA;
+			};
+			name = Debug;
+		};
+		6F47BA2FE0FBF3FECDCEF3FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIAUITests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = PalierIA;
+			};
+			name = Release;
+		};
+		8FA1A15725362F8F22302273 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9E02EFA89ED5B218F384C047 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierKitTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B1A469F7E9A1396078763083 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/PalierIA.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Palier IA";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierIA;
+				PRODUCT_NAME = PalierIA;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		E28C49F4E37A6E0517C421CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = fr.hubosoft.PalierKitTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0164AF702ABB1CD46476037B /* Build configuration list for PBXProject "PalierIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FA1A15725362F8F22302273 /* Debug */,
+				2240E7B5230BEB17EE3476BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1EBC3C2273F35BFC4443D413 /* Build configuration list for PBXNativeTarget "PalierKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E02EFA89ED5B218F384C047 /* Debug */,
+				E28C49F4E37A6E0517C421CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8D6EC67319255E178736C083 /* Build configuration list for PBXNativeTarget "PalierIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1A469F7E9A1396078763083 /* Debug */,
+				0EBFBE8D54F177CCFF39A61E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A5457E35AF974768327E83C /* Build configuration list for PBXNativeTarget "PalierIAUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46C5326B14BC0CEBAEF0812D /* Debug */,
+				6F47BA2FE0FBF3FECDCEF3FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D784A71DB4BB1BB7976FCD08 /* Build configuration list for PBXNativeTarget "PalierIATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16B66A71AD433C8FEEED042D /* Debug */,
+				26574DD21EA8C3828EEF7244 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6E5D18BA2B19FDCD76359C30 /* XCLocalSwiftPackageReference "Packages/PalierKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PalierKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		41DCE13CCA51EF062014B553 /* PalierKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PalierKit;
+		};
+		577FD0860A8813B170E5DB51 /* PalierKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PalierKit;
+		};
+		5EAC02B9D100CE1B08EE55D1 /* PalierKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PalierKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 28D809E24C3374CB6F36683C /* Project object */;
+}

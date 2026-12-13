@@ -1,0 +1,88 @@
+name: PalierIA
+options:
+  developmentLanguage: fr
+  bundleIdPrefix: fr.hubosoft
+  deploymentTarget:
+    macOS: "26.4"
+  xcodeVersion: "27.0"
+  createIntermediateGroups: true
+packages:
+  PalierKit:
+    path: Packages/PalierKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "26.4"
+    CODE_SIGN_IDENTITY: "Apple Development"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  PalierIA:
+    type: application
+    platform: macOS
+    sources: [App]
+    dependencies:
+      - package: PalierKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: fr.hubosoft.PalierIA
+        PRODUCT_NAME: PalierIA
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Palier IA
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+    entitlements:
+      path: App/PalierIA.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-only: true
+  PalierKitTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Packages/PalierKit/Tests/PalierKitTests]
+    dependencies:
+      - package: PalierKit
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: fr.hubosoft.PalierKitTests
+  PalierIATests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [AppTests]
+    dependencies:
+      - target: PalierIA
+      - package: PalierKit
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: fr.hubosoft.PalierIATests
+  PalierIAUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources: [AppUITests]
+    dependencies:
+      - target: PalierIA
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: fr.hubosoft.PalierIAUITests
+schemes:
+  PalierIA:
+    build:
+      targets:
+        PalierIA: all
+    test:
+      targets:
+        - PalierKitTests
+        - PalierIATests
+        - PalierIAUITests
+      gatherCoverageData: false
+    run:
+      config: Debug
